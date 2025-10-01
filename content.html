@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>New York Style</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Google FontsからAdaminaを読み込み -->
+<link href="https://fonts.googleapis.com/css2?family=Adamina&display=swap" rel="stylesheet">
+
+<!-- Google FontsからAguafina Scriptを読み込み -->
+<link href="https://fonts.googleapis.com/css2?family=Aguafina+Script&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <h1>New york style</h1>
+      <a href="street-2.html" class="next">next</a>
+    </header>
+
+    <hr>
+
+    <main class="content">
+      <div class="image">
+        <img src="street-1.jpg" alt="New York street scene">
+      </div>
+
+      <div class="legend">
+        <ul>
+          <li><span class="color color1"></span>治安</li>
+          <li><span class="color color2"></span>生活情報</li>
+          <li><span class="color color3"></span>文化</li>
+          <li><span class="color color4"></span>必需品</li>
+          <li><span class="color color5"></span>日常</li>
+        </ul>
+      </div>
+    </main>
+
+    <footer class="description">
+      <p>2025年のニューヨーク生活の情報を日本と比べながら、5点に的をしぼり情報発信してみました。</p>
+    </footer>
+
+    <div class="author">@Kimiaki yasui</div>
+
+  </div>
+  <style>
+    body {
+  font-family: 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: white;
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 30px auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 10px;
+  font-family: 'Adamina', serif;;
+}
+
+header h1 {
+  font-size: 20px;
+  font-weight: normal;
+}
+
+header .next {
+  font-size: 14px;
+  color: red;
+  text-decoration: none;
+  border: 1px solid #ccc;
+  padding: 2px 10px;
+  background-color: #eee;
+    font-family: 'Aguafina Script', cursive;
+}
+
+hr {
+  margin: 10px 0 30px;
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.image {
+  width: 70%;
+}
+
+.image img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #ccc;
+}
+
+.legend {
+  width: 25%;
+  display: flex;
+  align-items: center;
+}
+
+.legend ul {
+  list-style: none;
+  padding: 0;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.color {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  margin-right: 8px;
+  border-radius: 2px;
+}
+
+.color1 { background-color: #6633cc; } /* 治安 (紫) */
+.color2 { background-color: #eeee33; } /* 生活雑貨 (黄) */
+.color3 { background-color: #33ee33; } /* 文化 (緑) */
+.color4 { background-color: #ee3333; } /* 必需品 (赤) */
+.color5 { background-color: #f29400; } /* 日常 (橙) */
+
+.description {
+  margin-top: 40px;
+  font-size: 14px;
+  text-align: left;
+}
+
+.author {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #444;
+  padding: 10px 0;
+  border-top: 1px solid #ccc;
+}
+
+  </style>
+</body>
+</html>

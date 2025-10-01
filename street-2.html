@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>New York Style</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Google FontsからAguafina Scriptを読み込み -->
+<link href="https://fonts.googleapis.com/css2?family=Aguafina+Script&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <h1>New york style</h1>
+      <a href="index.html" class="next">top</a>
+
+      <!-- Google FontsからAdaminaを読み込み -->
+<link href="https://fonts.googleapis.com/css2?family=Adamina&display=swap" rel="stylesheet">
+    </header>
+
+    <hr>
+
+    <!-- 治安 -->
+    <section class="block">
+      <h2>治安</h2>
+      <div class="row">
+        <div class="text">
+          ニューヨークの治安は年々わるくなっています。大麻合法化若者の窃盗などが日本でも話題になりホームレスの人たちも増えこれからどうなってゆくんだろうとニューヨーカーの人達は考えています。
+        </div>
+        <div class="image">
+          <img src="street-5.jpg" alt="治安の様子">
+        </div>
+      </div>
+      <hr class="border">
+    </section>
+
+    <!-- 生活情報 -->
+    <section class="block">
+      <h2>生活情報</h2>
+      <div class="row reverse">
+        
+        <div class="text">
+          ニューヨークの生活は、スピード感と多様性にあふれて東京と似たところがあります。世界中の人々が集まり、さまざまな文化や食が体験しめる一方で、家賃や物価は非常に高く、生活コストもかさみます。地下鉄などの公共交通機関も発達していて便利ですが、混雑や遅延も日常茶飯事です。路上には情報が行き交う刺激的な都市で、チャンスも多い反面、争いも激しいです。
+        </div>
+        <div class="image">
+          <img src="street-6.jpg" alt="生活情報の様子">
+        </div>
+      </div>
+      <hr class="border-2">
+    </section>
+
+    <!-- 文化 -->
+    <section class="block">
+      <h2>文化</h2>
+      <div class="row">
+        <div class="text">
+          ニューヨークは、世界１エキサイティングな都市と言われアートや音楽、ファッションの発信地としても知られ、ブロードウェイのミュージカルや美術館など、文化的な魅力にあふれています。ストリートカルチャーやフードカルチャーも多彩で、日本食も大人気で日常生活の中にグローバル文化が自然と根付いています
+        </div>
+        <div class="image">
+          <img src="street-4.jpg" alt="文化の様子">
+        </div>
+      </div>
+      <hr>
+    </section>
+
+    <!-- 必需品 -->
+    <section class="block">
+      <h2>必需品</h2>
+      <div class="row reverse">
+        <div class="text">
+          ニューヨークでの生活には、防寒着が欠かせません。地域差に差があると言われていますが日本ほど夏は暑くなく、移動は地下鉄が中心のため、メトロカードが必須です。スマートフォンは日本と同じで、地図や決済に日常的に使います。若者、買い物帰りにエコバッグを持ち多くと便利です。クレジットカードが主流です。
+        </div>
+        <div class="image">
+          <img src="044.jpg" alt="必需品の様子">
+        </div>
+      </div>
+      <hr class="border-3">
+    </section>
+
+    <!-- 日常 -->
+    <section class="block">
+      <h2>日常</h2>
+      <div class="row">
+        <div class="text">
+          ニューヨークの日常は忙しく活気に満ちています。人々は朝から地下鉄で通勤し、街にはさまざまな言語が飛び交います。タクシーやフードトラックで手軽に食べ、夜には友人と飲トランジヤバーで過ごすことも。週末は美術館や公園でリラックスしたり、イベントに参加する人も多く、常に刺激のある生活が送れます。
+        </div>
+        <div class="image">
+          <img src="street-3.jpg" alt="日常の様子">
+        </div>
+      </div>
+      
+    </section>
+
+    <!-- フッター -->
+    <footer>
+      <div class="author">@kimiaki yasui</div>
+    </footer>
+
+  </div>
+  <style>
+    body {
+  font-family: 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin:  auto;
+  padding-bottom: 50px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 10px 10px;
+  font
+}
+
+header h1 {
+  font-size: 20px;
+  font-weight: normal;
+}
+
+header .next {
+  font-size: 14px;
+  color: red;
+  text-decoration: none;
+  border: 1px solid #ccc;
+  padding: 0px 10px;
+  background-color: #eee;
+  font-family: Aguafina Script;
+}
+
+hr {
+  margin: 0px 0 30px;
+}
+
+section.block {
+  margin-bottom: 50px;
+}
+
+section h2 {
+  font-size: 16px;
+  margin-bottom: 20px;
+  
+  padding-left: 10px;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.row.reverse {
+  flex-direction: row-reverse;
+}
+
+.text {
+  flex: 1;
+  font-size: 14px;
+  line-height: 1.8;
+  min-width: 250px;
+}
+
+.image {
+  flex: 1;
+  min-width: 250px;
+}
+
+.image img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #ccc;
+}
+
+footer {
+  background-color: #ddd;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+.author {
+  font-size: 14px;
+  color: #444;
+}
+
+  </style>
+</body>
+</html>
